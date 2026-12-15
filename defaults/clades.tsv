@@ -355,3 +355,39 @@ clade	gene	site	alt
 26F	nuc	3948	G
 26F	nuc	10416	T
 26F	nuc	28715	G
+
+26G	clade	25C
+26G	nuc	20178	T
+26G	nuc	22883	A
+26G	nuc	24034	T
+26G	nuc	8359	C
+26G	nuc	1194	C
+26G	nuc	3743	T
+26G	nuc	26730	A
+26G	nuc	1528	T
+26G	nuc	2226	T
+26G	nuc	14120	T
+26G	nuc	22899	A
+26G	nuc	28904	T
+26G	nuc	3874	T
+26G	nuc	23148	C
+26G	nuc	27138	C
+26G	nuc	19551	C
+26G	nuc	20380	T
+26G	nuc	23485	A
+26G	nuc	28976	G
+
+26H	clade	25C
+26H	nuc	20178	T
+26H	nuc	22883	A
+26H	nuc	24034	T
+26H	nuc	23758	T
+26H	nuc	3892	A
+26H	nuc	5178	A
+26H	nuc	23601	A
+26H	nuc	25528	T
+26H	nuc	232	C
+26H	nuc	12178	C
+26H	nuc	22865	T
+26H	nuc	23896	T
+26H	nuc	24703	C
