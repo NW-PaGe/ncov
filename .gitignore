@@ -11,6 +11,7 @@ defaults/colors_*.tsv
 ncov_wa/data/county_metadata.csv
 ncov_wa/data/tmp.tsv
 temp_decompressed.fasta
+private_data/
 
 
 # stats.json was removed in Snakemake v8
